@@ -22,6 +22,7 @@ You will need a LAMP stack. In this process, we use Apache, MariaDB and PHP 8.3
 - run `php artisan migrate`
 - run `php artisan db:seed`
 - run `php artisan storage:link`
+- create a cron job for user www-data : `* * * * * cd /path-to-topoclimb && php artisan schedule:run >> /dev/null 2>&1`
 
 An user with the hightest permissions is created, so you can log in with : Mail : `admin@system.localhost` / Password : `d4d5ehdp785pd81 `
 
